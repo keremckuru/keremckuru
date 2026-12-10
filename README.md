@@ -71,14 +71,6 @@ My contributions focus on frontend development, interface design and user-facing
 
 ---
 
-### [WAYMORE](https://github.com/keremckuru/WAYMORE)
-**Journey Discovery & Optimization Concept**
-
-A travel discovery and route-evaluation system exploring independent journey combinations, stopovers, cost structure, risks and effective experience value.  
-This project reflects my interest in structured decision systems, product thinking and optimization logic.
-
----
-
 ### [Production Scheduling with Dynamic Programming](https://github.com/keremckuru/production-scheduling-dp)
 **Algorithmic Optimization Project**
 
