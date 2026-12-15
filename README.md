@@ -56,10 +56,20 @@ Alongside software engineering, I have been working as a **freelance sportswear 
 ## 03 / Selected Work
 
 ### [KRM Design](https://github.com/keremckuru/krm-design)
-**Multilingual Design Portfolio & CMS**
+**Multilingual Design Platform & Custom CMS**
 
-A portfolio platform combining software engineering and design.  
-Built with Next.js, a custom backend architecture and database integration, with a strong focus on interface quality, content structure and multilingual presentation.
+![KRM Design](https://raw.githubusercontent.com/keremckuru/krm-design/v1.0.0/docs/showcase/01-home-hero.webp)
+
+A production-deployed platform combining software engineering, visual design and digital publishing.
+
+- 15 interface languages and 21 calendar-driven seasonal editions.
+- Custom CMS, archive discovery, interactive galleries and analytics.
+- Publication-aware media delivery and private cloud storage.
+- 552 passing automated regression tests.
+
+**Stack:** Next.js · React · Node.js · Turso · Cloudflare R2 · Tailwind CSS · Framer Motion
+
+[Live Website](https://krmdesign.vercel.app) · [Source Code](https://github.com/keremckuru/krm-design) · [v1.0.0 Release](https://github.com/keremckuru/krm-design/releases/tag/v1.0.0)
 
 ---
 
